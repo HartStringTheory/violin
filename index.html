@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jessie Hart | Violin Teaching & Performance</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: #f8fafc;
+      color: #1e293b;
+      line-height: 1.6;
+    }
+    header {
+      background: #0f172a;
+      color: #f8fafc;
+      padding: 48px 20px;
+      text-align: center;
+    }
+    header h1 { font-size: 2.2rem; margin-bottom: 8px; }
+    header p { color: #cbd5e1; max-width: 600px; margin: 0 auto 16px; }
+    header a {
+      color: #38bdf8;
+      text-decoration: none;
+      margin: 0 10px;
+      font-weight: 500;
+    }
+    header a:hover { text-decoration: underline; }
+    main {
+      max-width: 960px;
+      margin: 36px auto;
+      padding: 0 20px;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 24px;
+      margin-bottom: 32px;
+    }
+    .card {
+      background: #ffffff;
+      border-radius: 12px;
+      padding: 24px;
+      box-shadow: 0 4px 12px rgba(15, 23, 42, 0.06);
+      border: 1px solid #e2e8f0;
+    }
+    .card h2 {
+      font-size: 1.4rem;
+      margin-bottom: 10px;
+      color: #0f172a;
+    }
+    .badge {
+      display: inline-block;
+      background: #e0f2fe;
+      color: #0369a1;
+      font-size: 0.78rem;
+      font-weight: 600;
+      padding: 3px 10px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+    }
+    /* Placeholder styling for card images */
+    .img-placeholder {
+      width: 100%;
+      height: 200px;
+      background: #f1f5f9;
+      border: 2px dashed #cbd5e1;
+      border-radius: 8px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #64748b;
+      font-size: 0.9rem;
+      margin-bottom: 16px;
+      text-align: center;
+      padding: 12px;
+    }
+    /* Ready-to-use class for your real photos later */
+    .card-img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+      border-radius: 8px;
+      margin-bottom: 16px;
+      display: block;
+    }
+    .card ul {
+      margin: 12px 0 0 18px;
+      color: #475569;
+    }
+    .card li { margin-bottom: 6px; }
+    .media-section h2 {
+      font-size: 1.4rem;
+      margin-bottom: 12px;
+      color: #0f172a;
+    }
+    .video-wrapper {
+      position: relative;
+      padding-bottom: 56.25%; /* 16:9 aspect ratio */
+      height: 0;
+      overflow: hidden;
+      border-radius: 8px;
+      background: #0f172a;
+      margin-bottom: 20px;
+    }
+    .video-wrapper iframe {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      border: 0;
+    }
+    .audio-box {
+      background: #f1f5f9;
+      padding: 16px;
+      border-radius: 8px;
+    }
+    .audio-box p {
+      font-size: 0.9rem;
+      color: #475569;
+      margin-bottom: 8px;
+    }
+    audio { width: 100%; }
+    footer {
+      text-align: center;
+      padding: 24px 20px 40px;
+      color: #64748b;
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Jessie Hart</h1>
+    <p>Violinist &amp; Private Instructor &bull; Charlotte, NC</p>
+    <div>
+      <a href="mailto:your-email@example.com">Email</a>
+      <a href="https://hartstringtheory.github.io/portfolio/" target="_blank">Engineering Portfolio</a>
+    </div>
+  </header>
+
+  <main>
+    <div class="grid">
+      <!-- Card 1: Teaching -->
+      <section class="card">
+        <span class="badge">Private Studio</span>
+        <!-- Replace the div below with: <img src="images/teaching.jpg" alt="Violin teaching" class="card-img"> -->
+        <div class="img-placeholder">
+          Teaching photo placeholder<br>(images/teaching.jpg)
+        </div>
+        <h2>Violin Teaching</h2>
+        <p>Individualized instruction focused on strong fundamentals, relaxed technique, and musical expression for students of varying levels.</p>
+        <ul>
+          <li><strong>Lesson focus:</strong> Posture, bow control, intonation, and repertoire</li>
+          <li><strong>Schedule:</strong> Weekly lessons (email for current availability)</li>
+          <li><strong>Location:</strong> Charlotte, NC area</li>
+        </ul>
+      </section>
+
+      <!-- Card 2: Performing -->
+      <section class="card">
+        <span class="badge">Live &amp; Ensemble</span>
+        <!-- Replace the div below with: <img src="images/performing.jpg" alt="Violin performance" class="card-img"> -->
+        <div class="img-placeholder">
+          Performance photo placeholder<br>(images/performing.jpg)
+        </div>
+        <h2>Violin Performing</h2>
+        <p>Available for solo recitals, chamber music, weddings, private events, and recording sessions across the Charlotte area.</p>
+        <ul>
+          <li><strong>Repertoire:</strong> Classical, folk/fiddle, and contemporary arrangements</li>
+          <li><strong>Settings:</strong> Ceremonies, recitals, and ensemble collaborations</li>
+          <li><strong>Booking:</strong> Reach out via email with event date and details</li>
+        </ul>
+      </section>
+    </div>
+
+    <!-- Media Section: YouTube + Audio Sample -->
+    <section class="card media-section">
+      <h2>Listen &amp; Watch</h2>
+
+      <!-- 1. YouTube Embed: Replace VIDEO_ID with the code after "v=" in your YouTube URL -->
+      <div class="video-wrapper">
+        <iframe
+          src="https://www.youtube.com/embed/VIDEO_ID"
+          title="Violin performance video"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+          allowfullscreen>
+        </iframe>
+      </div>
+
+      <!-- 2. Audio Sample: Upload an .mp3 into an audio/ folder on GitHub -->
+      <div class="audio-box">
+        <p><strong>Audio Sample:</strong> Title of Piece (Replace with your track name)</p>
+        <audio controls>
+          <source src="audio/sample.mp3" type="audio/mpeg">
+          Your browser does not support the audio element.
+        </audio>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    &copy; 2026 Jessie Hart &bull; Charlotte, NC
+  </footer>
+
+</body>
+</html>
